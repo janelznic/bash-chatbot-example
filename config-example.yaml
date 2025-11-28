@@ -1,0 +1,5 @@
+API_KEY: ""
+API_URL: "https://api.anthropic.com/v1/messages"
+MODEL: "claude-sonnet-4-20250514"
+MAX_TOKENS: 64
+HISTORY_FILE: "chat_history.json"
